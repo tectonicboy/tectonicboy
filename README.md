@@ -19,7 +19,7 @@ low quality codebase. I love programming so I would never inflict on myself the 
 I use LLMs productively as a quicker search, to analyze code / other material and introducing me to new topics and ideas.
 I'm happy to utilize various AI-driven workflows on the job and evaluate their effectiveness.
 
-We've got to focus on authentic content made by people with a passion, instead of AI-generated pollution. Onwards and upwards folks!
+We've got to focus on authentic content made by people with passion, instead of AI-generated pollution. Onwards and upwards folks!
 
 Happy Hacking :)
 
